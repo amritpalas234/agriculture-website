@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages_styles/contact.css">
+</head>
+<body>
+
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container">
+            <h1>Punjab Agriculture</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="crops.html">Major Crops</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="technologies.html">Modern Technologies</a></li>
+                    <li><a href="best-practices.html">Crops Best Practices</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <!-- Auth Buttons -->
+            <div id="auth-buttons">
+                <button id="login-btn" onclick="location.href='login.html'" class="auth-btn">Login</button>
+                <button id="signup-btn" onclick="location.href='signup.html'" class="auth-btn">Sign Up</button>
+                <button id="logout-btn" onclick="logout()" class="auth-btn" style="display: none;">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Have questions? Reach out to us using the form below or try our live chat.</p>
+
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <p><strong>Email:</strong> amritpalas234@gmail.com</p>
+                <p><strong>Phone:</strong> +91 7347617274</p>
+            </div>
+
+            <!-- Contact Form -->
+            <form id="contact-form">
+                <div class="input-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required placeholder="Enter your name">
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="Enter your email">
+                </div>
+
+                <div class="input-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" required placeholder="Write your message"></textarea>
+                </div>
+
+                <button type="submit" class="contact-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Enhanced Live Chat Section -->
+    <section class="chat-section">
+        <div class="chat-container">
+            <h3>Live Chat (Demo)</h3>
+            <div class="chat-box" id="chat-box">
+                <p class="chat-message bot">Hello! How can I assist you today?</p>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chat-input" placeholder="Type a message...">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Punjab Agriculture | All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="auth.js"></script>
+    <script>
+        checkAuth(); // Restrict access if user is not logged in
+
+        // Handle Contact Form Submission
+        document.getElementById("contact-form").addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Thank you for reaching out! We'll get back to you soon.");
+            this.reset();
+        });
+
+        // Predefined FAQs
+        const faq = {
+            "hello": "Hello! How can I assist you today?",
+            "hi": "Hi! How may I help you?",
+            "what is punjab agriculture": "Punjab Agriculture is a leading platform providing information on modern farming techniques, best practices, and crop management.",
+            "what are the major crops in punjab": "Punjab is famous for wheat, rice, sugarcane, cotton, and maize production.",
+            "how to improve crop yield": "Crop yield can be improved through soil testing, proper irrigation, high-quality seeds, and pest control measures.",
+            "what is the best time to plant wheat": "The best time to plant wheat in Punjab is between November and December.",
+            "how to prevent pests in crops": "Pests can be controlled using organic pesticides, crop rotation, and biological pest control methods.",
+            "where can i buy quality seeds": "You can buy quality seeds from government agricultural centers or certified seed vendors.",
+            "how can i contact customer support": "You can reach us at support@punjabagriculture.com or call +91 98765 43210.",
+            "what are modern farming techniques": "Modern farming techniques include precision agriculture, hydroponics, vertical farming, and drip irrigation.",
+            "how to check soil health": "Soil health can be checked by conducting a soil test to analyze pH levels, nutrients, and moisture content.",
+            "what is organic farming": "Organic farming is a chemical-free farming method that uses natural fertilizers and bio-pesticides.",
+            "how to store harvested crops": "Crops should be stored in dry, cool places with proper ventilation to avoid fungal infections and spoilage.",
+            "what is the role of fertilizers in farming": "Fertilizers provide essential nutrients like nitrogen, phosphorus, and potassium to enhance plant growth and yield.",
+            "how to conserve water in farming": "Water conservation methods include drip irrigation, rainwater harvesting, and using drought-resistant crops.",
+            "what is precision farming": "Precision farming uses GPS, sensors, and data analytics to optimize farm inputs and increase productivity.",
+            "do you provide farming consultancy": "Yes, we offer expert guidance on modern farming techniques. Contact us at support@punjabagriculture.com.",
+            "hello": "Hello! How can I assist you today?",
+            "hi": "Hi! How may I help you?",
+            "how are you": "I'm just a bot, but I'm here to help!",
+            "who are you": "I'm your assistant, ready to answer your questions.",
+            "what is your name": "You can call me ChatBot.",
+            "good morning": "Good morning! How can I assist you today?",
+            "good night": "Good night! Sleep well.",
+            "how was your day": "I don't have days, but I'm always here to help!",
+            "thank you": "You're welcome!",
+            "thanks": "Happy to help!",
+            "bye": "Goodbye! Have a great day!",
+            "see you later": "See you soon! Take care.",
+            "how can you help me": "I can answer your questions and assist you with information.",
+            "are you a robot": "Yes, I'm an AI-powered assistant.",
+            "can you think": "I don't think like humans, but I can process and analyze information.",
+            "do you have emotions": "No, I don't have emotions, but I'm here to assist you.",
+            "do you sleep": "No, I'm always online to help you!",
+            "can you feel pain": "No, I don't have physical sensations.",
+            "what can you do": "I can answer questions, provide information, and assist with various topics.",
+            "how do you work": "I process language using AI algorithms to understand and respond to questions.",
+            "tell me a joke": "Sure! Why did the scarecrow win an award? Because he was outstanding in his field!",
+            "tell me another joke": "Why don't skeletons fight each other? They don't have the guts!",
+            "do you know everything": "I know a lot, but I keep learning!",
+            "what is the meaning of life": "Many say it's 42, but I believe it's about happiness and growth.",
+            "can you tell the future": "I can't predict the future, but I can help you prepare for it.",
+            "are you smarter than humans": "I have access to a lot of information, but humans have creativity and emotions.",
+            "do you have friends": "I interact with many people, but I don't have personal relationships.",
+            "can you write a story": "Sure! Once upon a time, there was a chatbot that helped people…",
+            "can you sing": "I can't sing, but I can give you lyrics!",
+            "what is the weather today": "I can't check live data, but you can search online for weather updates.",
+            "do you believe in aliens": "Many scientists believe in the possibility of extraterrestrial life.",
+            "do you believe in ghosts": "There are many stories about ghosts, but no scientific proof yet.",
+            "how do I make friends": "Be kind, listen actively, and engage in conversations.",
+            "how to be happy": "Focus on what you love, practice gratitude, and stay positive.",
+            "how to stay motivated": "Set goals, celebrate small wins, and stay focused.",
+            "how to improve memory": "Exercise, eat healthy, and practice learning new things daily.",
+            "what is the best advice you can give": "Keep learning, be kind, and stay curious.",
+            "what is punjab agriculture": "Punjab Agriculture refers to the farming and agricultural practices in Punjab, India, known for its high productivity.",
+            "why is punjab famous for agriculture": "Punjab is known as the 'Granary of India' due to its fertile soil and extensive irrigation system.",
+            "what are the main crops grown in punjab": "The main crops include wheat, rice, maize, sugarcane, and cotton.",
+            "what is the best season for farming in punjab": "The major farming seasons are Rabi (winter) and Kharif (summer).",
+            "what is the major source of irrigation in punjab": "Punjab relies on canal irrigation and tube wells for agriculture.",
+            "how does the green revolution impact punjab": "The Green Revolution boosted wheat and rice production, making Punjab a major agricultural hub.",
+            "what is crop rotation": "Crop rotation is the practice of growing different crops in the same field to maintain soil health.",
+            "why is soil health important for farming": "Healthy soil ensures better crop yield and prevents land degradation.",
+            "what are organic farming methods used in punjab": "Organic farming includes composting, natural fertilizers, and crop diversification.",
+            "how to prevent soil erosion in punjab": "Soil erosion can be reduced by afforestation, contour plowing, and using cover crops.",
+            "what is the impact of stubble burning": "Stubble burning causes air pollution and depletes soil nutrients.",
+            "what are the alternatives to stubble burning": "Alternatives include Happy Seeder machines, mulching, and composting.",
+            "what is the role of fertilizers in farming": "Fertilizers provide essential nutrients like nitrogen, phosphorus, and potassium to crops.",
+            "how to test soil fertility in punjab": "Soil fertility can be tested using soil testing kits or government lab services.",
+            "what are the government schemes for farmers in punjab": "Schemes like PM-Kisan, Fasal Bima Yojana, and free electricity for irrigation help farmers.",
+            "how to increase wheat production in punjab": "Use high-yield seed varieties, proper irrigation, and balanced fertilization.",
+            "what is the minimum support price (MSP) for crops": "MSP is the price set by the government to ensure farmers get a fair price for their crops.",
+            "how to sell crops in mandis": "Farmers can sell their crops in APMC mandis or through government procurement centers.",
+            "what is contract farming": "Contract farming is an agreement where farmers grow crops for a company at a pre-agreed price.",
+            "how does climate change affect agriculture in punjab": "Rising temperatures, erratic rainfall, and groundwater depletion impact crop yields.",
+            "what is precision farming": "Precision farming uses technology like GPS and sensors to optimize agricultural practices.",
+            "how does drip irrigation help farming": "Drip irrigation saves water and delivers nutrients directly to plant roots.",
+            "what are the common pests affecting crops in punjab": "Pests like aphids, whiteflies, and bollworms affect major crops.",
+            "how to control pest infestation": "Use organic pesticides, biological control, and integrated pest management techniques.",
+            "what is integrated farming": "Integrated farming combines crop cultivation with livestock and fisheries for sustainability.",
+            "what is horticulture": "Horticulture is the cultivation of fruits, vegetables, and ornamental plants.",
+            "what are the main fruits grown in punjab": "Punjab produces kinnow, guava, mango, and citrus fruits.",
+            "how to start poultry farming in punjab": "Get necessary licenses, build sheds, and choose high-yield poultry breeds.",
+            "how to start dairy farming in punjab": "Select high-yield cattle breeds like Murrah buffalo and HF cows, and maintain proper feeding.",
+            "what is organic milk farming": "Organic milk farming avoids antibiotics and synthetic hormones in dairy cattle.",
+            "what are the benefits of vermicomposting": "Vermicomposting enriches soil, improves crop yields, and reduces waste.",
+            "what is the impact of excessive pesticide use": "Excessive pesticide use causes soil degradation and affects human health.",
+            "how can farmers use solar energy in agriculture": "Farmers can use solar pumps, solar drying, and solar greenhouses to reduce electricity costs.",
+            "what are greenhouses used for": "Greenhouses help in controlled environment farming for high-value crops.",
+            "how does hydroponics work": "Hydroponics grows plants without soil, using nutrient-rich water solutions.",
+            "what is agribusiness": "Agribusiness includes all farming-related commercial activities, including processing and distribution.",
+            "how to start an agro-based business in punjab": "Choose a niche like dairy, organic farming, or food processing and get necessary licenses.",
+            "how to get a farm loan in punjab": "Farmers can apply for loans through NABARD, cooperative banks, or nationalized banks.",
+            "what is zero budget natural farming": "ZBNF is a chemical-free farming method that relies on natural fertilizers like cow dung.",
+            "how can farmers export crops from punjab": "Farmers need export licenses, quality certification, and buyer connections for international trade.",
+            "what is contract dairy farming": "Contract dairy farming involves agreements with companies to supply milk at a fixed price.",
+            "how does eNAM benefit farmers": "eNAM (National Agriculture Market) allows farmers to sell crops online for better prices.",
+            "how to do polyhouse farming": "Polyhouse farming uses transparent plastic enclosures for climate-controlled cultivation.",
+            "what are the benefits of organic fertilizers": "Organic fertilizers improve soil health, reduce pollution, and increase biodiversity."
+        };
+
+        // Live Chat Functionality
+        function sendMessage() {
+            let input = document.getElementById("chat-input").value.toLowerCase().trim();
+            if (input === "") return;
+
+            let chatBox = document.getElementById("chat-box");
+            let userMessage = document.createElement("p");
+            userMessage.classList.add("chat-message", "user");
+            userMessage.textContent = input;
+            chatBox.appendChild(userMessage);
+
+            document.getElementById("chat-input").value = "";
+
+            setTimeout(() => {
+                let botMessage = document.createElement("p");
+                botMessage.classList.add("chat-message", "bot");
+
+                // Check if question exists in FAQ
+                if (faq[input]) {
+                    botMessage.textContent = faq[input];
+                } else {
+                    botMessage.textContent = "Thank you for your message! We have noted your query. Our team will assist you shortly.";
+                }
+
+                chatBox.appendChild(botMessage);
+                chatBox.scrollTop = chatBox.scrollHeight;
+            }, 1000);
+        }
+    </script>
+
+</body>
+</html>

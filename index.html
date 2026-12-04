@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Punjab Agriculture</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="auth.js" defer></script> <!-- Ensure auth.js loads before other scripts -->
+</head>
+<body>
+
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container">
+            <h1>Punjab Agriculture</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="crops.html">Major Crops</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="technologies.html">Modern Technologies</a></li>
+                    <li><a href="best-practices.html">Crops Best Practices</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <!-- Auth Buttons -->
+            <div id="auth-buttons">
+                <button id="login-btn" onclick="location.href='login.html'" class="auth-btn">Login</button>
+                <button id="signup-btn" onclick="location.href='signup.html'" class="auth-btn">Sign Up</button>
+                <button id="logout-btn" onclick="logout()" class="auth-btn" style="display: none;">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <script>
+        // Function to handle login/logout button visibility
+        function checkAuth() {
+            const user = localStorage.getItem("loggedInUser");
+            if (user) {
+                document.getElementById("login-btn").style.display = "none";
+                document.getElementById("signup-btn").style.display = "none";
+                document.getElementById("logout-btn").style.display = "inline-block";
+            } else {
+                document.getElementById("login-btn").style.display = "inline-block";
+                document.getElementById("signup-btn").style.display = "inline-block";
+                document.getElementById("logout-btn").style.display = "none";
+            }
+        }
+
+        // Function to logout
+        function logout() {
+            localStorage.removeItem("loggedInUser");
+            alert("Logged out successfully!");
+            location.reload(); // Refresh the page to apply changes
+        }
+
+        checkAuth(); // Call function on page load
+    </script>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Welcome to Punjab Agriculture</h2>
+            <p>Discover the heart of India's agricultural excellence.</p>
+        </div>
+    </section>
+
+    <!-- Sections Grid -->
+    <section class="sections-grid">
+        <div class="section-box">
+            <img src="images/about.jpg" alt="About Punjab Agriculture">
+            <div class="section-content">
+                <h2>About</h2>
+                <p>Punjab, known as the "Granary of India," plays a vital role in India's food security.</p>
+                <a href="about.html" class="btn">Learn More</a>
+            </div>
+        </div>
+
+        <div class="section-box">
+            <img src="images/crops.jpg" alt="Major Crops">
+            <div class="section-content">
+                <h2>Major Crops</h2>
+                <p>Punjab is a leading producer of wheat, rice, and sugarcane, supporting India's agricultural economy.</p>
+                <a href="crops.html" class="btn">Learn More</a>
+            </div>
+        </div>
+
+        <div class="section-box">
+            <img src="images/gallery.jpg" alt="Gallery">
+            <div class="section-content">
+                <h2>Gallery</h2>
+                <p>Explore stunning visuals of Punjab's lush farms, hardworking farmers, and modern agricultural methods.</p>
+                <a href="gallery.html" class="btn">View Gallery</a>
+            </div>
+        </div>
+
+        <div class="section-box">
+            <img src="images/technologies.jpg" alt="Modern Technologies">
+            <div class="section-content">
+                <h2>Modern Technologies</h2>
+                <p>Discover how Punjab farmers use modern techniques like drip irrigation, precision farming.</p>
+                <a href="technologies.html" class="btn">Learn More</a>
+            </div>
+        </div>
+
+        <div class="section-box">
+            <img src="images/best-practices.jpg" alt="Crops Best Practices">
+            <div class="section-content">
+                <h2>Crops Best Practices</h2>
+                <p>Get expert tips on sustainable farming, soil conservation, and eco-friendly agricultural practices.</p>
+                <a href="best-practices.html" class="btn">Learn More</a>
+            </div>
+        </div>
+
+        <div class="section-box">
+            <img src="images/contact.jpg" alt="Contact Us">
+            <div class="section-content">
+                <h2>Contact Us</h2>
+                <p>Have any questions? Reach out to us for more information on Punjab Agriculture.</p>
+                <a href="contact.html" class="btn">Contact Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Punjab Agriculture | All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="auth.js"></script>
+<script>
+    if (!localStorage.getItem("loggedInUser")) {
+        alert("You need to log in first!");
+        window.location.href = "login.html";
+    }
+</script>
+
+
+</body>
+</html>

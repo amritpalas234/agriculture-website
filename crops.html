@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Major Crops of Punjab</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages_styles/crops.css">
+</head>
+<body>
+    <script>
+        if (!localStorage.getItem("loggedInUser")) {
+            alert("You need to log in first!");
+            window.location.href = "login.html";
+        }
+    </script>
+    
+
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container">
+            <h1>Punjab Agriculture</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="crops.html">Major Crops</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="technologies.html">Modern Technologies</a></li>
+                    <li><a href="best-practices.html">Crops Best Practices</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+    
+            <!-- Auth Buttons -->
+            <div id="auth-buttons">
+                <button id="login-btn" onclick="location.href='login.html'" class="auth-btn">Login</button>
+                <button id="signup-btn" onclick="location.href='signup.html'" class="auth-btn">Sign Up</button>
+                <button id="logout-btn" onclick="logout()" class="auth-btn" style="display: none;">Logout</button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Crops Introduction -->
+    <section class="crops-intro">
+        <div class="container">
+            <h2>Punjab: The Granary of India</h2>
+            <p>Punjab is considered the **"Granary of India"** due to its significant contribution to the country's food production. 
+               Blessed with fertile land, an extensive irrigation system, and a favorable climate, Punjab produces a variety of crops 
+               that support **both domestic consumption and exports**.</p>
+            <p>The major crops grown in Punjab include **wheat, rice, sugarcane, mustard, maize, and pulses**. Each of these crops plays 
+               a crucial role in the state's economy, providing food security and employment to millions of farmers.</p>
+        </div>
+    </section>
+
+    <!-- Major Crops Section -->
+    <section class="crops-list">
+        <div class="container">
+
+            <!-- Wheat -->
+            <div class="crop-item">
+                <img src="images/crops/wheat.jpg" alt="Wheat Crop">
+                <div class="crop-info">
+                    <h3>1. Wheat - The Lifeline of Punjab</h3>
+                    <p>Wheat is the **most important Rabi crop** in Punjab, covering vast agricultural land and contributing to 
+                       **over 40% of India’s total wheat production**. Punjab’s wheat is exported worldwide, making it a key 
+                       economic driver.</p>
+                    <ul>
+                        <li><b>Sowing Season:</b> November to December</li>
+                        <li><b>Harvesting:</b> March to April</li>
+                        <li><b>Water Requirement:</b> Moderate (Canal irrigation preferred)</li>
+                        <li><b>Uses:</b> Chapati, bread, biscuits, pasta, noodles, and industrial flour</li>
+                        <li><b>Nutritional Value:</b> Rich in carbohydrates, fiber, and protein</li>
+                        <li><b>Challenges:</b> Soil depletion due to continuous wheat-rice cycle</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Rice -->
+            <div class="crop-item">
+                <img src="images/crops/rice.jpg" alt="Rice Crop">
+                <div class="crop-info">
+                    <h3>2. Rice - The Backbone of Punjab’s Agriculture</h3>
+                    <p>Paddy (rice) farming is the **largest Kharif crop** in Punjab. Due to the Green Revolution, Punjab has become 
+                       one of the **leading rice producers in India**, significantly contributing to India's food security.</p>
+                    <ul>
+                        <li><b>Sowing Season:</b> May to June</li>
+                        <li><b>Harvesting:</b> September to October</li>
+                        <li><b>Water Requirement:</b> High (Flooded irrigation needed)</li>
+                        <li><b>Uses:</b> Basmati rice, steamed rice, rice flour, and rice-based products</li>
+                        <li><b>Nutritional Value:</b> Good source of carbohydrates and essential vitamins</li>
+                        <li><b>Challenges:</b> Excessive water usage leading to groundwater depletion</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Sugarcane -->
+            <div class="crop-item">
+                <img src="images/crops/sugarcane.jpg" alt="Sugarcane Crop">
+                <div class="crop-info">
+                    <h3>3. Sugarcane - Punjab’s Commercial Crop</h3>
+                    <p>Sugarcane is **one of Punjab’s major cash crops**, cultivated for its use in sugar production, jaggery, 
+                       ethanol, and biofuel industries.</p>
+                    <ul>
+                        <li><b>Sowing Season:</b> February to April</li>
+                        <li><b>Harvesting:</b> October to January</li>
+                        <li><b>Water Requirement:</b> High (Regular irrigation required)</li>
+                        <li><b>Uses:</b> Sugar, jaggery, ethanol, biofuels</li>
+                        <li><b>Nutritional Value:</b> Rich in natural sugars and energy-boosting elements</li>
+                        <li><b>Challenges:</b> Pest infestations and high water consumption</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Mustard -->
+            <div class="crop-item">
+                <img src="images/crops/mustard.jpg" alt="Mustard Crop">
+                <div class="crop-info">
+                    <h3>4. Mustard - The Key Oilseed Crop</h3>
+                    <p>Mustard is an **essential oilseed crop**, widely cultivated for its edible oil and medicinal properties. 
+                       It also acts as a natural pest repellent in fields.</p>
+                    <ul>
+                        <li><b>Sowing Season:</b> September to October</li>
+                        <li><b>Harvesting:</b> February to March</li>
+                        <li><b>Water Requirement:</b> Low to moderate</li>
+                        <li><b>Uses:</b> Mustard oil, spices, biofuels, organic pest control</li>
+                        <li><b>Nutritional Value:</b> Rich in omega-3 fatty acids and antioxidants</li>
+                        <li><b>Challenges:</b> Susceptibility to pests and fungal diseases</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Maize -->
+            <div class="crop-item">
+                <img src="images/crops/maize.jpg" alt="Maize Crop">
+                <div class="crop-info">
+                    <h3>5. Maize - The Versatile Crop</h3>
+                    <p>Maize is **an important crop for human and animal consumption**, grown across Punjab for its versatility 
+                       and high-yield benefits.</p>
+                    <ul>
+                        <li><b>Sowing Season:</b> June to July</li>
+                        <li><b>Harvesting:</b> September to October</li>
+                        <li><b>Water Requirement:</b> Moderate</li>
+                        <li><b>Uses:</b> Cornflour, popcorn, animal fodder</li>
+                        <li><b>Nutritional Value:</b> High in fiber, vitamins, and minerals</li>
+                        <li><b>Challenges:</b> Requires well-drained soil and regular crop rotation</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Punjab Agriculture | All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="auth.js"></script>
+<script>
+    if (!localStorage.getItem("loggedInUser")) {
+        alert("You need to log in first!");
+        window.location.href = "login.html";
+    }
+</script>
+
+
+</body>
+</html>

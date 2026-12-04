@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Farming Practices - Punjab</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages_styles/best-practices.css">
+</head>
+<body>
+
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container">
+            <h1>Punjab Agriculture</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="crops.html">Major Crops</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="technologies.html">Modern Technologies</a></li>
+                    <li><a href="best-practices.html">Crops Best Practices</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+    
+            <!-- Auth Buttons -->
+            <div id="auth-buttons">
+                <button id="login-btn" onclick="location.href='login.html'" class="auth-btn">Login</button>
+                <button id="signup-btn" onclick="location.href='signup.html'" class="auth-btn">Sign Up</button>
+                <button id="logout-btn" onclick="logout()" class="auth-btn" style="display: none;">Logout</button>
+            </div>
+        </div>
+    </header>
+    
+
+    <!-- Introduction Section -->
+    <section class="practices-intro">
+        <div class="container">
+            <h2>Learn the Best Farming Practices</h2>
+            <p>Explore step-by-step procedures for cultivating Punjab's major crops efficiently. Click on any crop below to view its complete farming guide.</p>
+        </div>
+    </section>
+
+    <!-- Crop Selection Grid -->
+    <section class="crop-selection">
+        <div class="container">
+            <div class="crop-grid">
+                <div class="crop-item">
+                    <a href="best-practices-crops/wheat.html">
+                        <img src="images/best-practices/wheat.jpg" alt="Wheat">
+                        <h3>Wheat</h3>
+                    </a>
+                </div>
+                <div class="crop-item">
+                    <a href="best-practices-crops/rice.html">
+                        <img src="images/best-practices/rice.jpg" alt="Rice">
+                        <h3>Rice</h3>
+                    </a>
+                </div>
+                <div class="crop-item">
+                    <a href="best-practices-crops/sugarcane.html">
+                        <img src="images/best-practices/sugarcane.jpg" alt="Sugarcane">
+                        <h3>Sugarcane</h3>
+                    </a>
+                </div>
+                <div class="crop-item">
+                    <a href="best-practices-crops/mustard.html">
+                        <img src="images/best-practices/mustard.jpg" alt="Mustard">
+                        <h3>Mustard</h3>
+                    </a>
+                </div>
+                <div class="crop-item">
+                    <a href="best-practices-crops/maize.html">
+                        <img src="images/best-practices/maize.jpg" alt="Maize">
+                        <h3>Maize</h3>
+                    </a>
+                </div>
+                <div class="crop-item">
+                    <a href="best-practices-crops/cotton.html">
+                        <img src="images/best-practices/cotton.jpg" alt="Cotton">
+                        <h3>Cotton</h3>
+                    </a>
+                </div>
+                <div class="crop-item">
+                    <a href="best-practices-crops/pulses.html">
+                        <img src="images/best-practices/pulses.jpg" alt="Pulses">
+                        <h3>Pulses</h3>
+                    </a>
+                </div>
+                <div class="crop-item">
+                    <a href="best-practices-crops/vegetables.html">
+                        <img src="images/best-practices/vegetables.jpg" alt="Vegetables">
+                        <h3>Vegetables</h3>
+                    </a>
+                </div>
+                <div class="crop-item">
+                    <a href="best-practices-crops/fruits.html">
+                        <img src="images/best-practices/fruits.jpg" alt="Fruits">
+                        <h3>Fruits</h3>
+                    </a>
+                </div>
+                <div class="crop-item">
+                    <a href="best-practices-crops/barley.html">
+                        <img src="images/best-practices/barley.jpg" alt="Barley">
+                        <h3>Barley</h3>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Punjab Agriculture | All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="auth.js"></script>
+<script>
+    if (!localStorage.getItem("loggedInUser")) {
+        alert("You need to log in first!");
+        window.location.href = "login.html";
+    }
+</script>
+
+
+</body>
+</html>

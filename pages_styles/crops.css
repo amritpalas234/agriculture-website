@@ -1,0 +1,129 @@
+/* Crops Page Styling */
+.crops-intro {
+    padding: 60px 20px;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+.crops-intro h2 {
+    font-size: 2.5em;
+    color: #228B22;
+    margin-bottom: 10px;
+}
+
+.crops-intro p {
+    font-size: 1.2em;
+    color: #333;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Crops List Section */
+.crops-list {
+    padding: 50px 20px;
+    background: white;
+}
+
+/* Crop Item */
+.crop-item {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: #f9f9f9;
+    padding: 20px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.crop-item:hover {
+    transform: scale(1.02);
+}
+
+/* Crop Image */
+.crop-item img {
+    width: 40%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* Crop Info */
+.crop-info {
+    width: 60%;
+}
+
+.crop-info h3 {
+    color: #228B22;
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+.crop-info p {
+    font-size: 1.1em;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Crop Details List */
+.crop-info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.crop-info ul li {
+    font-size: 1.1em;
+    color: #555;
+    padding-left: 25px;
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.crop-info ul li::before {
+    content: "✔";
+    color: #228B22;
+    position: absolute;
+    left: 0;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .crop-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .crop-item img {
+        width: 100%;
+        max-height: 300px;
+    }
+
+    .crop-info {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .crops-intro h2 {
+        font-size: 2em;
+    }
+
+    .crops-intro p {
+        font-size: 1em;
+    }
+
+    .crop-info h3 {
+        font-size: 1.5em;
+    }
+
+    .crop-info p {
+        font-size: 1em;
+    }
+
+    .crop-info ul li {
+        font-size: 1em;
+    }
+}

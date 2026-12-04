@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Punjab Agriculture</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages_styles/gallery.css">
+</head>
+<body>
+    <script>
+        if (!localStorage.getItem("loggedInUser")) {
+            alert("You need to log in first!");
+            window.location.href = "login.html";
+        }
+    </script>
+    
+
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container">
+            <h1>Punjab Agriculture</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="crops.html">Major Crops</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="technologies.html">Modern Technologies</a></li>
+                    <li><a href="best-practices.html">Crops Best Practices</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+    
+            <!-- Auth Buttons -->
+            <div id="auth-buttons">
+                <button id="login-btn" onclick="location.href='login.html'" class="auth-btn">Login</button>
+                <button id="signup-btn" onclick="location.href='signup.html'" class="auth-btn">Sign Up</button>
+                <button id="logout-btn" onclick="logout()" class="auth-btn" style="display: none;">Logout</button>
+            </div>
+        </div>
+    </header>
+    
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2>Punjab Agriculture Gallery</h2>
+            <p>Explore the beauty and hard work of Punjab's farmers through these images.</p>
+
+            <div class="gallery-grid">
+                <!-- Image Items with Explanation -->
+                <div class="gallery-item"><img src="images/Gallery/wheat-field.jpg" alt="Wheat Field"><p>A vast wheat field ready for harvest.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/rice-farm.jpg" alt="Rice Farm"><p>Golden rice paddies swaying in the wind.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/sugarcane-farm.jpg" alt="Sugarcane Field"><p>Sugarcane plantations thriving in fertile soil.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/farmer-working.jpg" alt="Farmer Working"><p>A hardworking farmer tending his crops.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/modern-farming.jpg" alt="Modern Farming"><p>Modern farming equipment in action.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/tractor-punjab.jpg" alt="Tractor"><p>A tractor plowing the fields efficiently.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/harvesting.jpg" alt="Harvesting"><p>Harvesting wheat using advanced machinery.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/sunset-field.jpg" alt="Sunset Farm"><p>Sunset over a beautiful Punjab farm.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/organic-farming.jpg" alt="Organic Farming"><p>Organic farming methods in Punjab.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/cattle-farm.jpg" alt="Cattle Farm"><p>Healthy cattle grazing on green fields.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/vegetable-farm.jpg" alt="Vegetable Farm"><p>Farmers growing fresh vegetables.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/fruits-orchard.jpg" alt="Fruit Orchard"><p>Fruit orchards producing fresh mangoes.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/farmers-market.jpg" alt="Farmers' Market"><p>A local farmers' market with fresh produce.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/drip-irrigation.jpg" alt="Drip Irrigation"><p>Efficient water management with drip irrigation.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/farm-house.jpg" alt="Farm House"><p>A traditional Punjabi farm house.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/mustard-field.jpg" alt="Mustard Field"><p>Bright yellow mustard fields in bloom.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/crop-storage.jpg" alt="Crop Storage"><p>Well-organized grain storage facilities.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/water-canal.jpg" alt="Water Canal"><p>Canal irrigation system ensuring water supply.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/dairy-farm.jpg" alt="Dairy Farm"><p>Milk production from Punjab’s dairy farms.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/bio-fertilizers.jpg" alt="Bio Fertilizers"><p>Use of bio-fertilizers for sustainable farming.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/rural-lifestyle.jpg" alt="Rural Lifestyle"><p>Traditional rural lifestyle of Punjab.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/water-saving.jpg" alt="Water Conservation"><p>Water conservation techniques in farming.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/solar-farming.jpg" alt="Solar Farming"><p>Solar panels powering agricultural land.</p></div>
+                <div class="gallery-item"><img src="images/Gallery/bee-farming.jpg" alt="Bee Farming"><p>Bee farming for natural honey production.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Punjab Agriculture | All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="auth.js"></script>
+<script>
+    if (!localStorage.getItem("loggedInUser")) {
+        alert("You need to log in first!");
+        window.location.href = "login.html";
+    }
+</script>
+
+
+</body>
+</html>

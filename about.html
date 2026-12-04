@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Punjab Agriculture</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages_styles/about.css">
+</head>
+<body>
+
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container">
+            <h1>Punjab Agriculture</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="crops.html">Major Crops</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="technologies.html">Modern Technologies</a></li>
+                    <li><a href="best-practices.html">Crops Best Practices</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+    
+            <!-- Auth Buttons -->
+            <div id="auth-buttons">
+                <button id="login-btn" onclick="location.href='login.html'" class="auth-btn">Login</button>
+                <button id="signup-btn" onclick="location.href='signup.html'" class="auth-btn">Sign Up</button>
+                <button id="logout-btn" onclick="logout()" class="auth-btn" style="display: none;">Logout</button>
+            </div>
+        </div>
+    </header>
+    
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <h2>About Punjab Agriculture</h2>
+            <p>Punjab is often referred to as the **"Granary of India"** due to its immense contribution to the country's food security. 
+               With fertile land, extensive irrigation systems, and progressive farming techniques, Punjab plays a critical role in 
+               India's agricultural economy.</p>
+        </div>
+
+        <div class="about-content">
+            <img src="images/about.jpg" alt="Punjab Agriculture">
+            <div class="about-text">
+                <h3>Key Contributions</h3>
+                <ul>
+                    <li>**Major producer of wheat and rice**, contributing over **18% of India's wheat** and **12% of India's rice**.</li>
+                    <li>Accounts for **nearly 30% of India’s total grain production**.</li>
+                    <li>Extensive use of **tube wells and canal irrigation**, covering **98% of its cultivated land**.</li>
+                    <li>Adoption of **advanced farming techniques** like mechanization, drip irrigation, and organic farming.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <script>
+        if (!localStorage.getItem("loggedInUser")) {
+            alert("You need to log in first!");
+            window.location.href = "login.html";
+        }
+    </script>
+    
+
+    <!-- Green Revolution Section -->
+    <section class="green-revolution">
+        <div class="container">
+            <h2>The Green Revolution in Punjab</h2>
+            <p>Punjab played a **pivotal role** in India's Green Revolution during the **1960s and 70s**. This revolution introduced 
+               **high-yield variety (HYV) seeds, chemical fertilizers, pesticides, and mechanized farming**, leading to a dramatic 
+               increase in agricultural productivity.</p>
+            <p>Due to the Green Revolution:</p>
+            <ul>
+                <li>**Food grain production doubled**, ensuring food security for India.</li>
+                <li>Introduction of **tractor-based farming**, making Punjab one of the most mechanized agricultural states.</li>
+                <li>Rise in **rural prosperity** but also challenges such as declining groundwater levels.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Modern Farming Section -->
+    <section class="modern-farming">
+        <div class="container">
+            <h2>Modern Farming Practices</h2>
+            <p>Farmers in Punjab have embraced **new-age technologies** to improve productivity and sustainability. Some of the modern 
+               farming techniques used include:</p>
+            <div class="techniques">
+                <div class="technique">
+                    <h3>1. Drip Irrigation</h3>
+                    <p>Efficient water management system that reduces water wastage and enhances crop yield.</p>
+                </div>
+                <div class="technique">
+                    <h3>2. Crop Rotation</h3>
+                    <p>Prevents soil depletion by alternating crops, ensuring long-term soil fertility.</p>
+                </div>
+                <div class="technique">
+                    <h3>3. Organic Farming</h3>
+                    <p>Reduction of chemical usage in favor of natural fertilizers and pest control methods.</p>
+                </div>
+                <div class="technique">
+                    <h3>4. Precision Farming</h3>
+                    <p>Use of GPS, AI, and sensors to monitor crops and optimize inputs for better yield.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Punjab Agriculture | All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="auth.js"></script>
+    <script>
+        if (!localStorage.getItem("loggedInUser")) {
+            alert("You need to log in first!");
+            window.location.href = "login.html";
+        }
+    </script>
+    
+</body>
+</html>

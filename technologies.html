@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Farming Technologies in Punjab</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages_styles/technologies.css">
+</head>
+<body>
+
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container">
+            <h1>Punjab Agriculture</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="crops.html">Major Crops</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="technologies.html">Modern Technologies</a></li>
+                    <li><a href="best-practices.html">Crops Best Practices</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+    
+            <!-- Auth Buttons -->
+            <div id="auth-buttons">
+                <button id="login-btn" onclick="location.href='login.html'" class="auth-btn">Login</button>
+                <button id="signup-btn" onclick="location.href='signup.html'" class="auth-btn">Sign Up</button>
+                <button id="logout-btn" onclick="logout()" class="auth-btn" style="display: none;">Logout</button>
+            </div>
+        </div>
+    </header>
+    
+
+    <!-- Technologies Introduction -->
+    <section class="tech-intro">
+        <div class="container">
+            <h2>Transforming Punjab's Agriculture with Technology</h2>
+            <p>Punjab has been at the forefront of adopting **modern agricultural technologies** to boost crop productivity, reduce environmental impact, and improve farmer livelihoods. These advancements have transformed traditional farming into a **highly efficient and sustainable** sector.</p>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="tech-list">
+        <div class="container">
+
+            <!-- Drip Irrigation -->
+            <div class="tech-item">
+                <img src="images/Technologies/drip-irrigation.jpg" alt="Drip Irrigation">
+                <div class="tech-info">
+                    <h3>1. Drip Irrigation</h3>
+                    <p>Drip irrigation is a **water-efficient method** that delivers water directly to plant roots, minimizing wastage. This technology is widely used in Punjab to conserve water while improving crop yield.</p>
+                    <ul>
+                        <li><b>Benefit:</b> Reduces water consumption by **up to 50%**</li>
+                        <li><b>Best Used For:</b> Vegetables, sugarcane, and orchard farming</li>
+                        <li><b>Challenge:</b> Requires initial investment</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Precision Farming -->
+            <div class="tech-item">
+                <img src="images/Technologies/precision-farming.jpg" alt="Precision Farming">
+                <div class="tech-info">
+                    <h3>2. Precision Farming</h3>
+                    <p>Precision farming uses **GPS, sensors, and AI-driven analytics** to optimize soil health, irrigation, and fertilizer usage. It helps farmers **reduce input costs** while increasing productivity.</p>
+                    <ul>
+                        <li><b>Benefit:</b> Improves crop yield and reduces chemical waste</li>
+                        <li><b>Best Used For:</b> Large-scale wheat, rice, and maize farming</li>
+                        <li><b>Challenge:</b> Requires technical knowledge and equipment</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Organic Farming -->
+            <div class="tech-item">
+                <img src="images/Technologies/organic-farming.jpg" alt="Organic Farming">
+                <div class="tech-info">
+                    <h3>3. Organic Farming</h3>
+                    <p>Organic farming avoids the use of synthetic fertilizers and pesticides, focusing on **natural methods** such as composting and crop rotation.</p>
+                    <ul>
+                        <li><b>Benefit:</b> Produces healthier crops and improves soil fertility</li>
+                        <li><b>Best Used For:</b> Fruits, vegetables, and pulses</li>
+                        <li><b>Challenge:</b> Requires more labor and time</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Mechanized Farming -->
+            <div class="tech-item">
+                <img src="images/Technologies/mechanized-farming.jpg" alt="Mechanized Farming">
+                <div class="tech-info">
+                    <h3>4. Mechanized Farming</h3>
+                    <p>Farmers in Punjab use **tractors, combine harvesters, and automated seeders** to improve efficiency and reduce manual labor.</p>
+                    <ul>
+                        <li><b>Benefit:</b> Speeds up farming operations and reduces labor costs</li>
+                        <li><b>Best Used For:</b> Large-scale wheat and rice farming</li>
+                        <li><b>Challenge:</b> High cost of machinery</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Solar-Powered Agriculture -->
+            <div class="tech-item">
+                <img src="images/Technologies/solar-farming.jpg" alt="Solar Farming">
+                <div class="tech-info">
+                    <h3>5. Solar-Powered Agriculture</h3>
+                    <p>Solar panels are being used in Punjab to **power irrigation pumps**, reducing dependency on fossil fuels and electricity.</p>
+                    <ul>
+                        <li><b>Benefit:</b> Reduces electricity costs and supports sustainability</li>
+                        <li><b>Best Used For:</b> Irrigation and greenhouse farming</li>
+                        <li><b>Challenge:</b> Initial installation costs</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Punjab Agriculture | All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="auth.js"></script>
+<script>
+    if (!localStorage.getItem("loggedInUser")) {
+        alert("You need to log in first!");
+        window.location.href = "login.html";
+    }
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background: #228B22;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+header {
+    background: url('../images/best-practices/wheat field.jpg') no-repeat center center/cover;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+main {
+    padding: 20px;
+}
+
+.practice {
+    background: #f9f9f9;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 5px solid #228B22;
+}
+
+footer {
+    background: #228B22;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

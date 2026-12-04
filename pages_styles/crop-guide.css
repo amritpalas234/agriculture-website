@@ -1,0 +1,50 @@
+/* Crop Guide Page Styling */
+.crop-intro {
+    padding: 60px 20px;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+.crop-intro h2 {
+    font-size: 2.5em;
+    color: #228B22;
+}
+
+.crop-intro img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* Crop Steps */
+.crop-step {
+    padding: 50px 20px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.crop-step h2 {
+    color: #228B22;
+}
+
+.crop-step img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* Back Button */
+.back-button {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.back-button .btn {
+    padding: 10px 20px;
+    background: #228B22;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
